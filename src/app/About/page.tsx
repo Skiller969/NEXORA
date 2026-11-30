@@ -6,7 +6,9 @@ export default function About() {
     <main className="bg-[#F7F3EB] min-h-screen text-[#9C7A54] items-center ">
       <NavBar />
       <div className="text-center text-[#2A2826]  mt-36 flex flex-col rounded-3xl w-full gap-3 mx-auto px-8 py-12">
-        <p className="">Welcome to NEXORA</p>
+        <p className="">
+          Welcome to <span className="font-serif font-semibold">NEXORA</span>
+        </p>
         <p className="text-4xl text-[#9C7A54]  font-bold font-serif">
           Modern design that actually feels like home.
         </p>
@@ -63,6 +65,20 @@ export default function About() {
           actually enjoy spending time.
         </p>
       </div>
+
+      <div className="flex flex-col gap-2 text-center mt-6 px-12 items-center pb-5">
+        <p className="text-[#9C7A54] text-2xl ml-2 font-semibold">
+          Pull up a chair and stay awhile
+        </p>
+        <p className="text-[#2A2826]">
+          Take your time looking around, see what we’ve been working on, or drop
+          us a quick hello—we’re always happy to chat
+        </p>
+        <p className="rounded-2xl bg-[#C8BBAE] text-[#2A2826] font-serif px-5 font-semibold py-3 w-fit mt-3">
+          Explore NEXORA
+        </p>
+      </div>
+      <Footer />
     </main>
   );
 }
