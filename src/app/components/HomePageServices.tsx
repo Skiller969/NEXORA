@@ -1,30 +1,6 @@
-const services = [
-  {
-    number: "01",
-    title: "Modular Interiors",
-    description:
-      "Tailored kitchen, wardrobe, and storage systems built for seamless everyday living.",
-  },
-  {
-    number: "02",
-    title: "Full-Home Architecture & Design",
-    description:
-      "End-to-end spatial planning, material curation, and turnkey execution from bare shell to move-in.",
-  },
-  {
-    number: "03",
-    title: "Bespoke Furniture & Millwork",
-    description:
-      "Custom-crafted solid wood pieces and built-ins proportioned specifically for your rooms.",
-  },
-  {
-    number: "04",
-    title: "Styling & Material Curation",
-    description:
-      "Warm lighting, natural textiles, and art placement that bring quiet character to modern spaces.",
-  },
-];
-
+import { services } from "../data/services";
+import Link from "next/link";
+import Footer from "./Footer";
 export default function HomePageServices() {
   return (
     <section
@@ -40,7 +16,7 @@ export default function HomePageServices() {
         </h2>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
-          {services.map((service) => (
+          {services.slice(0, 4).map((service) => (
             <div
               key={service.number}
               className="group rounded-2xl border border-[#2A2826]/15 bg-[#C8BBAE]/20 p-8 transition "
@@ -58,9 +34,14 @@ export default function HomePageServices() {
           ))}
         </div>
       </div>
-      <p className="text-center mt-3 bg-[#2A2826] text-[#F7F3EB] px-3 py-3 rounded-xl fon">
-        View more....
-      </p>
+      <div className="mt-6 text-center">
+        <Link
+          href="/service"
+          className="inline-block rounded-xl bg-[#2A2826] px-6 py-3 font-serif text-sm font-medium text-[#F7F3EB] transition-opacity hover:opacity-90"
+        >
+          View more...
+        </Link>
+      </div>
     </section>
   );
 }

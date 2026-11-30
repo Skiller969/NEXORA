@@ -1,9 +1,9 @@
 export default function Footer() {
   return (
     <footer className="grid w-full grid-cols-1 border-t border-[#2A2826]/15 md:grid-cols-2">
-      <div className="flex flex-col justify-center items-center bg-[#2A2826] px-4 py-3 text-[#F7F3EB] text-2xl md:px-16">
+      <div className="flex flex-col justify-center items-center bg-[#2A2826] px-4 py-3 text-[#F7F3EB] text-lg md:px-16">
         <p className="font-serif">Follow us</p>
-        <div className="flex gap-3 mt-4">
+        <div className="flex gap-3 mt-2">
           {/* insta */}
           <a
             href="#"
@@ -42,7 +42,10 @@ export default function Footer() {
           </a>
         </div>
       </div>
-      <div className="flex flex-col  justify-between bg-[#F7F3EB] px-10 py-8 text-[#2A2826] md:px-16">
+      <div
+        className="flex flex-col  justify-between  px-10 py-3  md:px-16 text-[#F7F3EB] bg-[#2A2826] text-xs
+       "
+      >
         <ul className="font-semibold font-serif flex gap-5 text-sm ">
           <li>Home</li>
           <li>Contact us</li>
