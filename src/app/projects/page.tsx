@@ -3,6 +3,17 @@ import NavBar from "../components/NavBar";
 import Image from "next/image";
 import ProjectCards from "../components/ProjectGallery";
 import ProjectCTA from "../components/ProjectCTA";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description: "Explore NEXORA's portfolio of residential and commercial interior design projects. Selected work 2021-2026 featuring thoughtful design and considered materials.",
+  openGraph: {
+    title: "Projects",
+    description: "A collection of spaces shaped by thoughtful design, considered materials, and a deeper understanding of how people live, work, and connect.",
+    type: "website",
+  },
+};
 
 export default function Projects() {
   return (

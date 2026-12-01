@@ -3,8 +3,19 @@ import Footer from "../components/Footer";
 import { services } from "../data/services";
 import Image from "next/image";
 import Link from "next/link";
+import { Metadata } from "next";
 
-export default function service() {
+export const metadata: Metadata = {
+  title: "Design Services",
+  description: "Explore NEXORA's tailored interior design services — modular interiors, full-home architecture, bespoke furniture, styling & material curation, project management, and color consultation.",
+  openGraph: {
+    title: "Design Services",
+    description: "Tailored interior design services for creating spaces that feel like home.",
+    type: "website",
+  },
+};
+
+export default function Services() {
   return (
     <main className="bg-[#F7F3EB] min-h-screen text-[#9C7A54] items-center ">
       <NavBar />
@@ -52,8 +63,8 @@ export default function service() {
           Ready to shape a space that truly feels like yours?
         </p>
         <p className="text-[#2A2826]">
-          Whether you’re planning a full-home transformation or refining a
-          single room, let’s talk through your ideas and timeline
+          Whether you're planning a full-home transformation or refining a
+          single room, let's talk through your ideas and timeline
         </p>
         <div className="mt-4 text-center mb-6">
           <Link

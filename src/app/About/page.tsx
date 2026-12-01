@@ -1,6 +1,17 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Link from "next/link";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description: "Learn about NEXORA's story, values, and mission. We create warm, modern interior spaces with intentional craft and human-centered design.",
+  openGraph: {
+    title: "About Us",
+    description: "Our story, values, and mission — warmth over hype, intentional craft, built around people.",
+    type: "website",
+  },
+};
 
 export default function About() {
   return (
@@ -38,7 +49,7 @@ export default function About() {
 
         <ul className="text-[#2A2826] ml-4  list-disc flex flex-col gap-2">
           <li>
-            Warmth Over Hype: Good design shouldn’t feel intimidating or stiff.
+            Warmth Over Hype: Good design shouldn&apos;t feel intimidating or stiff.
             We skip the corporate talk and focus on cozy, approachable spaces
             paired with clean, modern functionality.
           </li>

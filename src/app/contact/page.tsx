@@ -1,14 +1,24 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
+import { Metadata } from "next";
 
-export default function contact() {
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description:
+    "Get in touch with NEXORA for interior design services. Visit our studio in Andheri, Mumbai, or contact us by phone or email to start your design journey.",
+  openGraph: {
+    title: "Contact Us",
+    description:
+      "Let&apos;s create something warm together. Get in touch with NEXORA interior design studio.",
+    type: "website",
+  },
+};
+
+export default function Contact() {
   return (
     <main className="bg-[#F7F3EB] min-h-screen text-[#9C7A54] items-center ">
       <NavBar />
-      <div
-        className="flex flex-col text-center mt-36
-      "
-      >
+      <div className="flex flex-col text-center mt-36">
         <div>
           <p className="text-5xl font-semibold font-serif">Get in Touch</p>
           <p className="text-xs text-[#2A2826]">
