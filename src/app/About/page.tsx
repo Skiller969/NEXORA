@@ -1,5 +1,6 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
+import Link from "next/link";
 
 export default function About() {
   return (
@@ -58,7 +59,7 @@ export default function About() {
           Our Mission
         </p>
         <p className="text-[#2A2826]">
-          We’re here to bring a little more calm and comfort back to the
+          We&apos;re here to bring a little more calm and comfort back to the
           internet. Instead of chasing flashy trends or making things more
           complicated than they need to be, we focus on building a space that
           feels honest, intuitive, and genuinely welcoming—somewhere you
@@ -71,11 +72,11 @@ export default function About() {
           Pull up a chair and stay awhile
         </p>
         <p className="text-[#2A2826]">
-          Take your time looking around, see what we’ve been working on, or drop
-          us a quick hello—we’re always happy to chat
+          Take your time looking around, see what we&apos;ve been working on, or
+          drop us a quick hello—we&apos;re always happy to chat
         </p>
         <p className="rounded-2xl bg-[#C8BBAE] text-[#2A2826] font-serif px-5 font-semibold py-3 w-fit mt-3">
-          Explore NEXORA
+          <Link href="/projects">Explore NEXORA</Link>
         </p>
       </div>
       <Footer />

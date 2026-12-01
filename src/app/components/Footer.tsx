@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="grid w-full grid-cols-1 border-t border-[#2A2826]/15 md:grid-cols-2">
@@ -46,11 +47,22 @@ export default function Footer() {
         className="flex flex-col  justify-between  px-10 py-3  md:px-16 text-[#F7F3EB] bg-[#2A2826] text-xs
        "
       >
-        <ul className="font-semibold font-serif flex gap-5 text-sm ">
-          <li>Home</li>
-          <li>Contact us</li>
-          <li>About us</li>
-          <li>Services</li>
+        <ul className=" font-serif flex gap-5 text-sm ">
+          <Link href="/" className="text-xs ">
+            Home
+          </Link>
+          <Link href="/About" className="text-xs ">
+            About
+          </Link>
+          <Link href="/projects" className="text-xs ">
+            Projects
+          </Link>
+          <Link href="/service" className="text-xs ">
+            Services
+          </Link>
+          <Link href="/contact" className="text-xs ">
+            Contact
+          </Link>
         </ul>
         <div className="grid grid-cols-2 font-serif font-semibold mt-2">
           <div>

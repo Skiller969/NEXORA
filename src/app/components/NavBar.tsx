@@ -19,7 +19,7 @@ export default function NavBar() {
         <Link href="/service" className="text-xl font-semibold">
           Services
         </Link>
-        <Link href="#contact" className="text-xl font-semibold">
+        <Link href="/contact" className="text-xl font-semibold">
           Contact
         </Link>
       </div>
